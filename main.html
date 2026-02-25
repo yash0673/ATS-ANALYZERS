@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Main - AI ATS Resume Analyzer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <header>
+        <h1>AI ATS Resume Analyzer - Dashboard</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="main.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Resume Analysis Dashboard</h2>
+            <p>
+                Welcome to the main dashboard. Upload your resume and analyze it
+                against a job description to improve your ATS match score.
+            </p>
+        </section>
+
+        <section>
+            <h2>Start New Analysis</h2>
+            <form>
+                <label for="resume">Upload Resume:</label><br><br>
+                <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx"><br><br>
+
+                <label for="jobdesc">Enter Job Description:</label><br><br>
+                <textarea id="jobdesc" name="jobdesc" rows="8" cols="60" placeholder="Paste job description here..."></textarea><br><br>
+
+                <button type="submit">Analyze</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Previous Reports</h2>
+            <ul>
+                <li>Software Developer - 78% Match</li>
+                <li>Data Analyst - 65% Match</li>
+                <li>Frontend Engineer - 82% Match</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Analysis Summary</h2>
+            <p><strong>Latest Match Score:</strong> --%</p>
+
+            <h3>Strength Areas</h3>
+            <ul>
+                <li>Technical Skills Alignment</li>
+                <li>Relevant Work Experience</li>
+            </ul>
+
+            <h3>Improvement Areas</h3>
+            <ul>
+                <li>Add missing technical keywords</li>
+                <li>Quantify achievements with metrics</li>
+                <li>Optimize formatting for ATS readability</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI ATS Resume Analyzer. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
